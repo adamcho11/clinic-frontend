@@ -1,0 +1,9 @@
+{
+  "name": "clinic-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check app.js && node --check config.js"
+  }
+}
